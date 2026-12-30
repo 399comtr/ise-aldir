@@ -1,0 +1,10 @@
+{
+  "name": "İşe Aldır | Kamu İlan Duyuru",
+  "short_name": "İşe Aldır",
+  "description": "Bağımsız KPSS'li ve KPSS'siz kamu ilanları, harita ve ücretsiz CV oluşturucu.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1D3A",
+  "theme_color": "#1D4ED8"
+}

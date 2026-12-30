@@ -1,0 +1,1372 @@
+{
+  "updatedAt": "2026-12-30T14:24:17+03:00",
+  "jobs": [
+    {
+      "id": "saglik-29061",
+      "institution": "T.C. Sağlık Bakanlığı",
+      "title": "29.061 Sözleşmeli Sağlık Personeli Alımı (KPSS 2026/3)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS P3 (Lisans), P93 (Ön Lisans), P94 (Ortaöğretim) merkezi yerleştirme",
+      "quota": 29061,
+      "nationwide": true,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez ve 81 İl Taşra",
+          "count": 29061
+        }
+      ],
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-07",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "ÖSYM AİS",
+      "applyUrl": "https://ais.osym.gov.tr/",
+      "sourceUrl": "https://osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "summary": "Tercihler 30 Aralık 2026 (11.00) – 7 Ocak 2027 (23.59) arasında ÖSYM AİS üzerinden alınmaktadır. Kontenjan dağılımında 12.966 hemşire, 3.246 ebe, 9.678 sağlık teknikeri ve teknisyeni ile diğer branşlar yer almaktadır. En fazla 30 tercih yapılabilir; posta/elden başvurular geçersizdir."
+    },
+    {
+      "id": "turkseker-259",
+      "institution": "Türkiye Şeker Fabrikaları A.Ş. (Türkşeker)",
+      "title": "259 Sürekli İşçi Alımı (14 Şeker + 2 Makine Fabrikası)",
+      "category": "Sürekli İşçi",
+      "kpssStatus": "KPSS'siz",
+      "kpssDetail": "KPSS şartı aranmıyor — İŞKUR başvurusu, mesleki belge ve ikamet şartı",
+      "quota": 259,
+      "nationwide": false,
+      "provinces": [
+        "Konya",
+        "Van",
+        "Balıkesir",
+        "Ağrı",
+        "Tokat",
+        "Ankara",
+        "Burdur",
+        "Elazığ",
+        "Eskişehir",
+        "Kars",
+        "Kastamonu",
+        "Malatya",
+        "Uşak",
+        "Yozgat"
+      ],
+      "districts": [
+        {
+          "province": "Konya",
+          "district": "Ereğli Şeker Fabrikası",
+          "count": 26
+        },
+        {
+          "province": "Van",
+          "district": "Erciş Şeker Fabrikası",
+          "count": 25
+        },
+        {
+          "province": "Balıkesir",
+          "district": "Susurluk Şeker Fabrikası",
+          "count": 24
+        },
+        {
+          "province": "Ağrı",
+          "district": "Ağrı Şeker Fabrikası",
+          "count": 22
+        },
+        {
+          "province": "Konya",
+          "district": "Ilgın Şeker Fabrikası",
+          "count": 22
+        },
+        {
+          "province": "Tokat",
+          "district": "Turhal Makine Fabrikası",
+          "count": 7
+        },
+        {
+          "province": "Ankara",
+          "district": "Ankara Makine & Şeker Fab.",
+          "count": 2
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-04",
+      "education": "İlkokul / Lise ve Dengi",
+      "eduLevels": [
+        "lise"
+      ],
+      "channel": "İŞKUR e-Şube",
+      "applyUrl": "https://esube.iskur.gov.tr/",
+      "sourceUrl": "https://www.cnnturk.com/turkiye/turkseker-isci-alimi-sartlari-2026-iskur-turkseker-isci-alimi-kadro-ve-kontenjan-dagilimi-nasil-turkseker-isci-alimi-basvurulari-3514546",
+      "summary": "Şeker fabrikalarına 200 sürekli işçi, engelli ve eski hükümlü statüsünde 50 işçi ile Ankara ve Turhal makine fabrikalarına 9 personel olmak üzere toplam 259 sürekli işçi istihdam edilecektir."
+    },
+    {
+      "id": "ticaret-245",
+      "institution": "T.C. Ticaret Bakanlığı",
+      "title": "245 Personel Alımı",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS puan türü ve kılavuz şartlarına göre değerlendirme",
+      "quota": 245,
+      "nationwide": true,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez ve Taşra",
+          "count": 245
+        }
+      ],
+      "startDate": "2027-01-11",
+      "deadline": "2027-01-22",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Ticaret Bakanlığı bünyesinde 245 personel alımı için başvurular 11 Ocak - 22 Ocak 2027 tarihleri arasında alınacaktır."
+    },
+    {
+      "id": "kegm-96",
+      "institution": "Kıyı Emniyeti Genel Müdürlüğü (KEGM)",
+      "title": "96 Daimi İşçi (Gemici, Yağcı, İkinci Kaptan, Mühendis)",
+      "category": "Sürekli İşçi",
+      "kpssStatus": "Karma",
+      "kpssDetail": "Gemici (24) & Yağcı (24): KPSS'siz noter kurası • 2. Kaptan (24) & 2. Mühendis (24): KPSS P3",
+      "quota": 96,
+      "nationwide": false,
+      "provinces": [
+        "İstanbul",
+        "İzmir",
+        "Çanakkale",
+        "Samsun",
+        "Trabzon"
+      ],
+      "districts": [
+        {
+          "province": "İstanbul",
+          "district": "Kıyı Emniyeti Merkez / İstasyonlar",
+          "count": 96
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-04",
+      "education": "Lise / Ön Lisans / Lisans (Denizcilik)",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "İŞKUR / Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=9758d0b6-8dd1-4173-8648-1ca2ea23c417",
+      "sourceUrl": "https://www.posta.com.tr/galeri/kiyi-emniyeti-96-daimi-isci-alimi-basvurulari-basladi-mi-iskur-basvuru-sartlari-ve-kadro-dagilimi-nasil-kiyi-emniyeti-isci-alimi-kpss-3081812",
+      "summary": "İkinci kaptan ve ikinci mühendis kadroları için KPSS P3 puanı aranırken, gemici ve yağcı pozisyonlarında KPSS şartı olmadan noter kurası ve sözlü sınav uygulanacaktır."
+    },
+    {
+      "id": "hazine-74",
+      "institution": "T.C. Hazine ve Maliye Bakanlığı",
+      "title": "74 Hazine ve Maliye Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu ilgili puan türleri",
+      "quota": 74,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 74
+        }
+      ],
+      "startDate": "2027-01-11",
+      "deadline": "2027-01-22",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Hazine ve Maliye Bakanlığı merkez teşkilatında görevlendirilmek üzere 74 uzman yardımcısı alınacaktır."
+    },
+    {
+      "id": "dhmi-arff-52",
+      "institution": "Devlet Hava Meydanları İşletmesi (DHMİ)",
+      "title": "52 ARFF Memuru (Havalimanı Kurtarma ve Yangın)",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "2026 KPSS P93 (Ön Lisans) en az 70 puan",
+      "quota": 52,
+      "nationwide": true,
+      "provinces": [
+        "Ankara",
+        "İstanbul",
+        "Antalya",
+        "İzmir"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Taşra Havalimanları",
+          "count": 52
+        }
+      ],
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-06",
+      "education": "Ön Lisans",
+      "eduLevels": [
+        "onlisans"
+      ],
+      "channel": "DHMİ / Kariyer Kapısı",
+      "applyUrl": "https://dhmi.gov.tr/Sayfalar/DuyuruDetay.aspx?q=263",
+      "sourceUrl": "https://dhmi.gov.tr/Sayfalar/DuyuruDetay.aspx?q=263",
+      "summary": "DHMİ taşra teşkilatı havalimanlarında görev yapmak üzere KPSS P93 puan türünden en az 70 puan almış 52 ARFF memuru istihdam edilecektir."
+    },
+    {
+      "id": "gib-40",
+      "institution": "Gelir İdaresi Başkanlığı (GİB)",
+      "title": "40 Devlet Gelir Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 40,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez Teşkilatı",
+          "count": 40
+        }
+      ],
+      "startDate": "2027-01-13",
+      "deadline": "2027-01-20",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Gelir İdaresi Başkanlığı merkez teşkilatında görevlendirilmek üzere 40 devlet gelir uzman yardımcısı alınacaktır."
+    },
+    {
+      "id": "sbb-38",
+      "institution": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+      "title": "38 Strateji ve Bütçe Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS en az 70 puan ve üzeri",
+      "quota": 38,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 38
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-11",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://www.memurlar.net/haber/1188640/en-az-70-kpss-puani-yeterli-sbb-38-uzman-yardimcisi-alacak.html",
+      "summary": "İktisat, maliye, kamu yönetimi, mühendislik ve ilgili bölümlerden mezun adaylar için 38 uzman yardımcısı kadrosu açılmıştır."
+    },
+    {
+      "id": "saglik-mufettis-35",
+      "institution": "T.C. Sağlık Bakanlığı",
+      "title": "35 Müfettiş Yardımcısı Alımı",
+      "category": "Müfettiş Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 35,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez (Bilkent)",
+          "count": 35
+        }
+      ],
+      "startDate": "2026-12-21",
+      "deadline": "2026-12-31",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığında istihdam edilmek üzere 35 müfettiş yardımcısı alınacaktır."
+    },
+    {
+      "id": "cevre-30",
+      "institution": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+      "title": "30 Çevre ve Şehircilik Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 30,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 30
+        }
+      ],
+      "startDate": "2026-12-24",
+      "deadline": "2026-12-31",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Bakanlık merkez teşkilatı için 30 uzman yardımcısı yarışma sınavı ile alınacaktır."
+    },
+    {
+      "id": "devlet-arsivleri-30",
+      "institution": "Devlet Arşivleri Başkanlığı",
+      "title": "30 Sözleşmeli Personel Alımı",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 30,
+      "nationwide": false,
+      "provinces": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Yenimahalle (Merkez)",
+          "count": 15
+        },
+        {
+          "province": "İstanbul",
+          "district": "Kağıthane (Osmanlı Arşivi)",
+          "count": 15
+        }
+      ],
+      "startDate": "2026-12-21",
+      "deadline": "2026-12-31",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığına 30 sözleşmeli personel istihdam edilecektir."
+    },
+    {
+      "id": "dhmi-htk-30",
+      "institution": "Devlet Hava Meydanları İşletmesi (DHMİ)",
+      "title": "30 Stajyer ve Asistan Hava Trafik Kontrolörü",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS P3 + bilgisayar destekli seçme ve sözlü sınav",
+      "quota": 30,
+      "nationwide": true,
+      "provinces": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez / Taşra Havalimanları",
+          "count": 30
+        }
+      ],
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-06",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html",
+      "summary": "Hava trafik hizmetlerinde görevlendirilmek üzere stajyer ve asistan hava trafik kontrolörü alımı yapılacaktır."
+    },
+    {
+      "id": "tarim-24",
+      "institution": "T.C. Tarım ve Orman Bakanlığı",
+      "title": "24 Tarım ve Orman Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu yarışma sınavı",
+      "quota": 24,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya / Lodumlu",
+          "count": 24
+        }
+      ],
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-31",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Bakanlık merkez teşkilatında görevlendirilmek üzere 24 Tarım ve Orman Uzman Yardımcısı alınacaktır."
+    },
+    {
+      "id": "adalet-bilisim-22",
+      "institution": "T.C. Adalet Bakanlığı",
+      "title": "22 Sözleşmeli Bilişim Personeli",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS P3 (%70) + YDS (%30) puan değerlendirmesi",
+      "quota": 22,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Bilgi İşlem GM)",
+          "count": 22
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-12",
+      "education": "Lisans (Mühendislik / Bilişim)",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Bilgi İşlem Genel Müdürlüğü bünyesinde yazılım, sistem ve siber güvenlik alanlarında 22 sözleşmeli bilişim personeli istihdam edilecektir."
+    },
+    {
+      "id": "turkpatent-18",
+      "institution": "Türk Patent ve Marka Kurumu",
+      "title": "18 Sınai Mülkiyet Uzman Yardımcısı",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 18,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Yenimahalle (Hipodrom)",
+          "count": 18
+        }
+      ],
+      "startDate": "2026-12-31",
+      "deadline": "2027-01-30",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Sınai mülkiyet alanlarında yetiştirilmek üzere 18 uzman yardımcısı alınacaktır."
+    },
+    {
+      "id": "sirnak-uni-16",
+      "institution": "Şırnak Üniversitesi Rektörlüğü",
+      "title": "16 Sözleşmeli Personel Alımı (4/B)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "2026 KPSS B Grubu puan sıralaması",
+      "quota": 16,
+      "nationwide": false,
+      "provinces": [
+        "Şırnak"
+      ],
+      "districts": [
+        {
+          "province": "Şırnak",
+          "district": "Merkez (Mehmet Emin Acar Kampüsü)",
+          "count": 16
+        }
+      ],
+      "startDate": "2026-12-25",
+      "deadline": "2027-01-11",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Şırnak Üniversitesi birimlerinde istihdam edilmek üzere 16 sözleşmeli personel (4/B) alınacaktır."
+    },
+    {
+      "id": "kapadokya-15",
+      "institution": "Kapadokya Alan Başkanlığı",
+      "title": "15 Sürekli İşçi (Mimar, Plancı, Mühendis, Güvenlik, Şoför)",
+      "category": "Sürekli İşçi",
+      "kpssStatus": "Karma",
+      "kpssDetail": "Mimar, Şehir Plancısı, Makine Müh.: KPSS'siz • Güvenlik (P93), Şoför/Aşçı/Temizlik (P94): en az 60",
+      "quota": 15,
+      "nationwide": false,
+      "provinces": [
+        "Nevşehir"
+      ],
+      "districts": [
+        {
+          "province": "Nevşehir",
+          "district": "Ürgüp / Göreme (Alan Başkanlığı)",
+          "count": 15
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-11",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kapadokyaalan.ktb.gov.tr/enterprise/announcements/kapadokya-alan-baskanligi-15-surekli-isci-personel-alim-ilani-hakkinda-duyuru-21122026",
+      "sourceUrl": "https://www.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html",
+      "summary": "3 pozisyonda (1 mimar, 1 şehir plancısı, 1 makine mühendisi) KPSS şartı aranmazken, diğer 12 kadroda en az 60 KPSS puanı ile sözlü sınav yapılacaktır. Yaş sınırı 35'tir."
+    },
+    {
+      "id": "usak-uni-15",
+      "institution": "Uşak Üniversitesi Rektörlüğü",
+      "title": "15 Sözleşmeli Personel (4/B)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "2026 KPSS en az 70 puan (puan sıralaması)",
+      "quota": 15,
+      "nationwide": false,
+      "provinces": [
+        "Uşak"
+      ],
+      "districts": [
+        {
+          "province": "Uşak",
+          "district": "Merkez (1 Eylül Kampüsü)",
+          "count": 15
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-11",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://haberoptimum.com/haber/29410699/kamu-kurumlari-dugmeye-basti-onlarca-personel-alinacak",
+      "summary": "3 büro personeli, 1 destek personeli, 1 şoför, 6 sağlık teknikeri, 2 tekniker ve 2 teknisyen olmak üzere toplam 15 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "ahbv-13",
+      "institution": "Ankara Hacı Bayram Veli Üniversitesi",
+      "title": "13 Sözleşmeli Personel (4/B)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu puan sıralaması",
+      "quota": 13,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya / Beşevler",
+          "count": 13
+        }
+      ],
+      "startDate": "2026-12-24",
+      "deadline": "2027-01-07",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Ankara Hacı Bayram Veli Üniversitesi birimlerinde istihdam edilmek üzere 13 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "hmb-muhasebat-10",
+      "institution": "T.C. Hazine ve Maliye Bakanlığı",
+      "title": "10 Stajyer Muhasebat Kontrolörü",
+      "category": "Müfettiş Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 10,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 10
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-08",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü bünyesinde 10 stajyer kontrolör alınacaktır."
+    },
+    {
+      "id": "milli-saraylar-10",
+      "institution": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı",
+      "title": "10 Uzman Yardımcısı Alımı (İdari/Mali, Müzecilik, Restorasyon)",
+      "category": "Uzman Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "2025/2026 KPSS P32 (4 İdari ve Mali İşler) ve KPSS P3 (4 Müzecilik, 2 Restorasyon) en az 70 puan; sözlü sınav",
+      "quota": 10,
+      "nationwide": false,
+      "provinces": [
+        "İstanbul"
+      ],
+      "districts": [
+        {
+          "province": "İstanbul",
+          "district": "Merkez Teşkilatı",
+          "count": 10
+        }
+      ],
+      "startDate": "2026-12-31",
+      "deadline": "2027-01-31",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://www.memurlar.net/haber/1188748/iki-kuruma-84-uzman-yardimcisi-alinacak-iste-basvuru-sartlari.html",
+      "summary": "İstanbul merkez teşkilatında Genel İdare Hizmetleri sınıfı 9. derece kadrolara 10 uzman yardımcısı alınacaktır. Başvurular 31 Aralık 2026 (10.00) – 31 Ocak 2027 (23.59) arasında Kariyer Kapısı üzerinden yapılacaktır."
+    },
+    {
+      "id": "saglik-bilisim-9",
+      "institution": "T.C. Sağlık Bakanlığı",
+      "title": "9 Sözleşmeli Bilişim Personeli",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS + YDS / özel tecrübe şartı",
+      "quota": 9,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Bilkent)",
+          "count": 9
+        }
+      ],
+      "startDate": "2026-12-17",
+      "deadline": "2027-01-04",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde 9 sözleşmeli bilişim personeli alınacaktır."
+    },
+    {
+      "id": "vakiflar-8",
+      "institution": "Vakıflar Genel Müdürlüğü",
+      "title": "8 Müfettiş Yardımcısı Alımı",
+      "category": "Müfettiş Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 8,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 8
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-15",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığında görevlendirilmek üzere 8 müfettiş yardımcısı alınacaktır."
+    },
+    {
+      "id": "ndk-7",
+      "institution": "Nükleer Düzenleme Kurumu",
+      "title": "7 Veri Hazırlama ve Kontrol İşletmeni (VHKİ)",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 7,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 7
+        }
+      ],
+      "startDate": "2026-12-21",
+      "deadline": "2026-12-31",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Nükleer Düzenleme Kurumu merkez teşkilatında görev yapacak 7 VHKİ alımı yapılacaktır."
+    },
+    {
+      "id": "kultur-7",
+      "institution": "T.C. Kültür ve Turizm Bakanlığı",
+      "title": "7 Sözleşmeli Personel",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 7,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Merkez",
+          "count": 7
+        }
+      ],
+      "startDate": "2026-12-25",
+      "deadline": "2027-01-08",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Kültür ve Turizm Bakanlığı birimlerinde istihdam edilmek üzere 7 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "kultur-restorator-6",
+      "institution": "T.C. Kültür ve Turizm Bakanlığı",
+      "title": "6 Sözleşmeli Restoratör",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 6,
+      "nationwide": false,
+      "provinces": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Restorasyon Birimleri",
+          "count": 6
+        }
+      ],
+      "startDate": "2026-12-16",
+      "deadline": "2026-12-30",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Kültür ve Turizm Bakanlığı bünyesinde 6 sözleşmeli restoratör alımı için bugün son başvuru günüdür."
+    },
+    {
+      "id": "gtu-6",
+      "institution": "Gebze Teknik Üniversitesi",
+      "title": "6 Sözleşmeli Personel (+ Akademik Kadro)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS puanı + sözlü sınav",
+      "quota": 6,
+      "nationwide": false,
+      "provinces": [
+        "Kocaeli"
+      ],
+      "districts": [
+        {
+          "province": "Kocaeli",
+          "district": "Gebze",
+          "count": 6
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-13",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://haberoptimum.com/haber/29410699/kamu-kurumlari-dugmeye-basti-onlarca-personel-alinacak",
+      "summary": "Gebze Teknik Üniversitesinde görevlendirilmek üzere KPSS ve sözlü sınav ile 6 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "hmb-mufettis-6",
+      "institution": "T.C. Hazine ve Maliye Bakanlığı",
+      "title": "6 Hazine ve Maliye Müfettiş Yardımcısı",
+      "category": "Müfettiş Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 6,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Merkez)",
+          "count": 6
+        }
+      ],
+      "startDate": "2027-01-04",
+      "deadline": "2027-01-15",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Hazine ve Maliye Bakanlığı teftiş biriminde istihdam edilmek üzere 6 müfettiş yardımcısı alınacaktır."
+    },
+    {
+      "id": "trabzon-uni-4",
+      "institution": "Trabzon Üniversitesi Rektörlüğü",
+      "title": "4 Sözleşmeli Personel (4/B)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 4,
+      "nationwide": false,
+      "provinces": [
+        "Trabzon"
+      ],
+      "districts": [
+        {
+          "province": "Trabzon",
+          "district": "Akçaabat (Söğütlü)",
+          "count": 4
+        }
+      ],
+      "startDate": "2026-12-21",
+      "deadline": "2027-01-04",
+      "education": "Lise / Ön Lisans / Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Trabzon Üniversitesi birimlerinde istihdam edilmek üzere 4 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "kuzka-4",
+      "institution": "Kuzey Anadolu Kalkınma Ajansı (KUZKA)",
+      "title": "4 Uzman / Destek Personeli",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS puanı + sözlü sınav",
+      "quota": 4,
+      "nationwide": false,
+      "provinces": [
+        "Kastamonu"
+      ],
+      "districts": [
+        {
+          "province": "Kastamonu",
+          "district": "Merkez",
+          "count": 4
+        }
+      ],
+      "startDate": "2026-12-24",
+      "deadline": "2027-01-14",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Kastamonu merkezli KUZKA bünyesinde TR82 bölgesinde görev yapacak 4 personel alınacaktır."
+    },
+    {
+      "id": "hacettepe-bilisim-3",
+      "institution": "Hacettepe Üniversitesi Rektörlüğü",
+      "title": "3 Sözleşmeli Bilişim Personeli",
+      "category": "Memur / Özel Kadro",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS / YDS / özel tecrübe şartı",
+      "quota": 3,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya (Beytepe)",
+          "count": 3
+        }
+      ],
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-30",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Hacettepe Üniversitesi bilgi işlem birimlerinde görev yapacak 3 sözleşmeli bilişim personeli için bugün son başvuru günüdür."
+    },
+    {
+      "id": "dt-3",
+      "institution": "Devlet Tiyatroları Genel Müdürlüğü",
+      "title": "3 Sözleşmeli Personel Alımı",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 3,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Altındağ (Ulus)",
+          "count": 3
+        }
+      ],
+      "startDate": "2026-12-21",
+      "deadline": "2027-01-04",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Devlet Tiyatroları Genel Müdürlüğü bünyesinde 3 sözleşmeli personel istihdam edilecektir."
+    },
+    {
+      "id": "tcdd-3",
+      "institution": "TCDD İşletmesi Genel Müdürlüğü",
+      "title": "3 Müfettiş Yardımcısı Alımı",
+      "category": "Müfettiş Yardımcısı",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS A Grubu",
+      "quota": 3,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Altındağ (Gar / Merkez)",
+          "count": 3
+        }
+      ],
+      "startDate": "2026-12-08",
+      "deadline": "2027-01-08",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Kariyer Kapısı",
+      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
+      "summary": "Türkiye Cumhuriyeti Devlet Demiryolları Teftiş Kurulu Başkanlığına 3 müfettiş yardımcısı alınacaktır."
+    },
+    {
+      "id": "balikesir-uni-2",
+      "institution": "Balıkesir Üniversitesi Rektörlüğü",
+      "title": "2 Sözleşmeli Personel (4/B)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 2,
+      "nationwide": false,
+      "provinces": [
+        "Balıkesir"
+      ],
+      "districts": [
+        {
+          "province": "Balıkesir",
+          "district": "Altıeylül (Çağış Kampüsü)",
+          "count": 2
+        }
+      ],
+      "startDate": "2026-12-23",
+      "deadline": "2027-01-06",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Balıkesir Üniversitesi birimlerinde çalıştırılmak üzere 2 sözleşmeli personel istihdam edilecektir."
+    },
+    {
+      "id": "ankara-ka-2",
+      "institution": "Ankara Kalkınma Ajansı",
+      "title": "2 Sürekli İşçi Alımı",
+      "category": "Sürekli İşçi",
+      "kpssStatus": "KPSS'siz",
+      "kpssDetail": "İŞKUR / Ajans özel şartları ile başvuru",
+      "quota": 2,
+      "nationwide": false,
+      "provinces": [
+        "Ankara"
+      ],
+      "districts": [
+        {
+          "province": "Ankara",
+          "district": "Çankaya",
+          "count": 2
+        }
+      ],
+      "startDate": "2026-12-25",
+      "deadline": "2027-01-11",
+      "education": "Lise / Ön Lisans",
+      "eduLevels": [
+        "lise",
+        "onlisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Ankara Kalkınma Ajansı bünyesinde istihdam edilmek üzere 2 sürekli işçi alınacaktır."
+    },
+    {
+      "id": "ipekyolu-2",
+      "institution": "İpekyolu Kalkınma Ajansı (İKA)",
+      "title": "2 Sözleşmeli Personel",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS puanı ve değerlendirme",
+      "quota": 2,
+      "nationwide": false,
+      "provinces": [
+        "Gaziantep"
+      ],
+      "districts": [
+        {
+          "province": "Gaziantep",
+          "district": "Şehitkamil",
+          "count": 2
+        }
+      ],
+      "startDate": "2027-01-06",
+      "deadline": "2027-01-20",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Gaziantep merkezli İpekyolu Kalkınma Ajansı bünyesinde 2 sözleşmeli personel istihdam edilecektir."
+    },
+    {
+      "id": "samsun-uni-1",
+      "institution": "Samsun Üniversitesi Rektörlüğü",
+      "title": "1 Sözleşmeli Personel",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 1,
+      "nationwide": false,
+      "provinces": [
+        "Samsun"
+      ],
+      "districts": [
+        {
+          "province": "Samsun",
+          "district": "Canik",
+          "count": 1
+        }
+      ],
+      "startDate": "2026-12-24",
+      "deadline": "2027-01-07",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Samsun Üniversitesi bünyesinde 1 sözleşmeli personel istihdam edilecektir."
+    },
+    {
+      "id": "hakkari-uni-1",
+      "institution": "Hakkari Üniversitesi Rektörlüğü",
+      "title": "1 Sözleşmeli Canlı Model (Güzel Sanatlar Fakültesi)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'siz",
+      "kpssDetail": "KPSS şartı yok — en az lise mezunu, sözlü sınav ile şahsen başvuru",
+      "quota": 1,
+      "nationwide": false,
+      "provinces": [
+        "Hakkari"
+      ],
+      "districts": [
+        {
+          "province": "Hakkari",
+          "district": "Merkez",
+          "count": 1
+        }
+      ],
+      "startDate": "2026-12-28",
+      "deadline": "2027-01-11",
+      "education": "En az Lise Mezunu",
+      "eduLevels": [
+        "lise"
+      ],
+      "channel": "Şahsen Başvuru",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://haberoptimum.com/haber/29410699/kamu-kurumlari-dugmeye-basti-onlarca-personel-alinacak",
+      "summary": "Güzel Sanatlar Fakültesinde görevlendirilmek üzere KPSS şartı aranmaksızın sözlü sınav sonucuna göre 1 sözleşmeli canlı model alınacaktır."
+    },
+    {
+      "id": "rteu-1",
+      "institution": "Recep Tayyip Erdoğan Üniversitesi",
+      "title": "1 Sözleşmeli Personel",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "KPSS B Grubu",
+      "quota": 1,
+      "nationwide": false,
+      "provinces": [
+        "Rize"
+      ],
+      "districts": [
+        {
+          "province": "Rize",
+          "district": "Merkez (Fener Mah.)",
+          "count": 1
+        }
+      ],
+      "startDate": "2026-12-29",
+      "deadline": "2027-01-12",
+      "education": "Ön Lisans / Lisans",
+      "eduLevels": [
+        "onlisans",
+        "lisans"
+      ],
+      "channel": "SBB Kamu İlan",
+      "applyUrl": "https://kamuilan.sbb.gov.tr/",
+      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
+      "summary": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğü bünyesinde 1 sözleşmeli personel alınacaktır."
+    },
+    {
+      "id": "candir-belediyesi-1",
+      "institution": "Yozgat Çandır Belediye Başkanlığı",
+      "title": "1 Sözleşmeli Mühendis Alımı (Harita / Jeodezi / İnşaat)",
+      "category": "Sözleşmeli Personel",
+      "kpssStatus": "KPSS'li",
+      "kpssDetail": "2026 KPSS P3 en az 65 puan + en az B sınıfı sürücü belgesi",
+      "quota": 1,
+      "nationwide": false,
+      "provinces": [
+        "Yozgat"
+      ],
+      "districts": [
+        {
+          "province": "Yozgat",
+          "district": "Çandır",
+          "count": 1
+        }
+      ],
+      "startDate": "2027-02-01",
+      "deadline": "2027-02-04",
+      "education": "Lisans",
+      "eduLevels": [
+        "lisans"
+      ],
+      "channel": "Belediye (Şahsen/Posta/E-posta)",
+      "applyUrl": "https://www.habereguven.com/kamu-kurumlari-ve-universiteler-personel-alacak-yeni-ilanlar-resmi-gazetede",
+      "sourceUrl": "https://www.memurjet.com/is-ilanlari/candir-belediyesi-1-muhendis-alimi",
+      "summary": "8. derece TH sınıfı kadro için Harita, Jeodezi ve Fotogrametri, Geomatik veya İnşaat Mühendisliği mezunu 1 sözleşmeli mühendis alınacaktır. Sınava girmeye hak kazananlar 15 Şubat 2027 tarihinde ilan edilecektir."
+    }
+  ],
+  "news": [
+    {
+      "id": "news-30dec-osym",
+      "category": "KPSS / ÖSYM",
+      "title": "Sağlık Bakanlığı KPSS-2026/3 tercih ekranı açıldı: 29.061 personel alınacak",
+      "summary": "ÖSYM AİS üzerinden 30 Aralık 2026 (11.00) – 7 Ocak 2027 (23.59) tarihleri arasında tercih alınacak. 12.966 hemşire, 3.246 ebe ve 9.678 sağlık teknikeri/teknisyeni kadrosu öne çıkıyor.",
+      "source": "ÖSYM / Haberton",
+      "date": "30 Aralık 2026",
+      "url": "https://osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
+    },
+    {
+      "id": "news-30dec-rg",
+      "category": "Resmî Gazete",
+      "title": "30 Aralık 2026 Resmî Gazete (33476): Hasta Hakları Yönetmeliği ve 2027 cezaları",
+      "summary": "Hasta ve Çalışan Hakları Başvuru Sistemi kurulmasına dair yönetmelik değişikliği, 12171–12173 sayılı Cumhurbaşkanı Kararları ve 2027 yılı idari para cezası tebliğleri yayımlandı.",
+      "source": "Hürriyet",
+      "date": "30 Aralık 2026",
+      "url": "https://www.hurriyet.com.tr/bilgi/galeri/resmi-gazete-kararlari-30-aralik-2026-bugun-resmi-gazete-atama-kararlari-neler-hasta-haklari-yonetmeliginde-yapilan-degisiklik-yayinlandi-43431303"
+    },
+    {
+      "id": "news-30dec-turkpatent",
+      "category": "Kariyer Kapısı",
+      "title": "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı alımı yarın başlıyor",
+      "summary": "31 Aralık 2026'da başlayıp 30 Ocak 2027'de sona erecek başvurular Kariyer Kapısı üzerinden alınacak. Adaylar sözlü giriş sınavıyla değerlendirilecek.",
+      "source": "TGRT Haber",
+      "date": "30 Aralık 2026",
+      "url": "https://www.tgrthaber.com/ekonomi/turkpatent-18-uzman-yardimcisi-alacak-basvurular-yarin-basliyor-iste-35-yas-ve-kpss-3380076"
+    },
+    {
+      "id": "news-29dec-milli-hazine",
+      "category": "Kamu Alımları",
+      "title": "Hazine ve Maliye (74) ile Milli Saraylar (10) toplam 84 uzman yardımcısı alacak",
+      "summary": "Milli Saraylar başvuruları 31 Aralık 2026 – 31 Ocak 2027 (KPSS ≥ 70), Hazine ve Maliye başvuruları 11–22 Ocak 2027 (KPSS ≥ 75 + YDS ≥ 70) tarihleri arasında yapılacak.",
+      "source": "Memurlar.net",
+      "date": "29 Aralık 2026",
+      "url": "https://www.memurlar.net/haber/1188748/iki-kuruma-84-uzman-yardimcisi-alinacak-iste-basvuru-sartlari.html"
+    },
+    {
+      "id": "news-1",
+      "category": "KPSS / ÖSYM",
+      "title": "Sağlık Bakanlığı'na 29.061 sözleşmeli personel alınacak",
+      "summary": "Merkez ve taşra teşkilatında görevlendirilmek üzere 29.061 sözleşmeli sağlık personeli KPSS 2026/3 merkezi yerleştirmesiyle alınacak. Tercihler 7 Ocak 2027'ye kadar ÖSYM üzerinden yapılacak.",
+      "source": "TRT Haber",
+      "date": "30 Aralık 2026",
+      "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
+    },
+    {
+      "id": "news-2",
+      "category": "Resmî Gazete",
+      "title": "Resmî Gazete'de bugün (30 Aralık 2026): İdari para cezaları %27,83 arttı",
+      "summary": "30 Aralık 2026 tarihli Resmî Gazete'de 2027 yılı yeniden değerleme oranları, idari para cezaları tebliği ve TKGM değerleme raporlarının 7 gün içinde iletilmesine dair yeni düzenleme yayımlandı.",
+      "source": "Haberci TV",
+      "date": "30 Aralık 2026",
+      "url": "https://www.habercitv.com.tr/resmi-gazete-30-aralik-2026da-neler-var-cezalar-2783-artti"
+    },
+    {
+      "id": "news-3",
+      "category": "Kamu Alımları",
+      "title": "Türkşeker 14 ilde 259 sürekli işçi alacak: Şartlar belli oldu",
+      "summary": "Türkiye Şeker Fabrikaları A.Ş., 14 şeker fabrikası ile Ankara ve Turhal makine fabrikalarına 259 daimi işçi alıyor. En yüksek kontenjan Ereğli (26), Erciş (25) ve Susurluk (24) fabrikalarında.",
+      "source": "CNN Türk",
+      "date": "29 Aralık 2026",
+      "url": "https://www.cnnturk.com/turkiye/turkseker-isci-alimi-sartlari-2026-iskur-turkseker-isci-alimi-kadro-ve-kontenjan-dagilimi-nasil-turkseker-isci-alimi-basvurulari-3514546"
+    },
+    {
+      "id": "news-4",
+      "category": "Kamu Alımları",
+      "title": "Kıyı Emniyeti 96 daimi işçi alımı için başvurular başladı",
+      "summary": "Gemici ve yağcı kadrolarında KPSS şartı aranmadan noter kurası ile, ikinci kaptan ve ikinci mühendis kadrolarında ise KPSS P3 puanıyla toplam 96 daimi işçi alımı yapılacak.",
+      "source": "Yeni Şafak",
+      "date": "28 Aralık 2026",
+      "url": "https://www.yenisafak.com/kiyi-emniyeti-daimi-isci-alimi-basvurulari-ne-zaman-bitiyor-iskur-uzerinden-nasil-yapilir-sartlar-neler-h-4886742"
+    },
+    {
+      "id": "news-5",
+      "category": "Kamu Alımları",
+      "title": "Kamu personel alımı: 9 kurum toplam 441 kadro için ilana çıktı",
+      "summary": "Aralık ayı sonunda yayımlanan ilanlarla Türkşeker, Kıyı Emniyeti, Strateji ve Bütçe Başkanlığı, Gebze Teknik ve Uşak Üniversiteleri başta olmak üzere 9 kurumda 441 yeni kadro açıldı.",
+      "source": "Memurlar.net",
+      "date": "28 Aralık 2026",
+      "url": "https://www.memurlar.net/haber/1188640/en-az-70-kpss-puani-yeterli-sbb-38-uzman-yardimcisi-alacak.html"
+    }
+  ]
+}

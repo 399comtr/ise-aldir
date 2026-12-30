@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Yayına aldığınızda kendi alan adınızla güncelleyin:
+Sitemap: https://ORNEK-ALAN-ADINIZ.com/sitemap.xml
