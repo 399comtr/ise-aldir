@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:24:17+03:00",
+  "updatedAt": "2026-12-31T02:19:08+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -826,38 +826,6 @@
       "summary": "Kültür ve Turizm Bakanlığı birimlerinde istihdam edilmek üzere 7 sözleşmeli personel alınacaktır."
     },
     {
-      "id": "kultur-restorator-6",
-      "institution": "T.C. Kültür ve Turizm Bakanlığı",
-      "title": "6 Sözleşmeli Restoratör",
-      "category": "Sözleşmeli Personel",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS B Grubu",
-      "quota": 6,
-      "nationwide": false,
-      "provinces": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Restorasyon Birimleri",
-          "count": 6
-        }
-      ],
-      "startDate": "2026-12-16",
-      "deadline": "2026-12-30",
-      "education": "Ön Lisans / Lisans",
-      "eduLevels": [
-        "onlisans",
-        "lisans"
-      ],
-      "channel": "Kariyer Kapısı",
-      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "summary": "Kültür ve Turizm Bakanlığı bünyesinde 6 sözleşmeli restoratör alımı için bugün son başvuru günüdür."
-    },
-    {
       "id": "gtu-6",
       "institution": "Gebze Teknik Üniversitesi",
       "title": "6 Sözleşmeli Personel (+ Akademik Kadro)",
@@ -979,36 +947,6 @@
       "applyUrl": "https://kamuilan.sbb.gov.tr/",
       "sourceUrl": "https://kamuilan.sbb.gov.tr/",
       "summary": "Kastamonu merkezli KUZKA bünyesinde TR82 bölgesinde görev yapacak 4 personel alınacaktır."
-    },
-    {
-      "id": "hacettepe-bilisim-3",
-      "institution": "Hacettepe Üniversitesi Rektörlüğü",
-      "title": "3 Sözleşmeli Bilişim Personeli",
-      "category": "Memur / Özel Kadro",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS / YDS / özel tecrübe şartı",
-      "quota": 3,
-      "nationwide": false,
-      "provinces": [
-        "Ankara"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Çankaya (Beytepe)",
-          "count": 3
-        }
-      ],
-      "startDate": "2026-12-15",
-      "deadline": "2026-12-30",
-      "education": "Lisans",
-      "eduLevels": [
-        "lisans"
-      ],
-      "channel": "SBB Kamu İlan",
-      "applyUrl": "https://kamuilan.sbb.gov.tr/",
-      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
-      "summary": "Hacettepe Üniversitesi bilgi işlem birimlerinde görev yapacak 3 sözleşmeli bilişim personeli için bugün son başvuru günüdür."
     },
     {
       "id": "dt-3",
@@ -1287,6 +1225,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-609751091",
+      "category": "Kamu Haberleri",
+      "title": "Ticaret Bakanlığı'na 245 personel alınacak",
+      "summary": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak. Bakanlığın işe alım ilanı Resmi Gazete'de yayımlandı.",
+      "source": "TRT Haber Ekonomi",
+      "date": "31.12.2026 02:19",
+      "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html"
+    },
     {
       "id": "news-30dec-osym",
       "category": "KPSS / ÖSYM",
