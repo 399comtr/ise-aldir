@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:49:49+03:00",
+  "updatedAt": "2026-12-31T10:59:57+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1225,6 +1225,24 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-480297152",
+      "category": "Resmî Gazete",
+      "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+      "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu, 1 Ocak 2027'de yürürlüğe girmek üzere Resmi Gazete'nin mükerrer sayısında yayımlandı.",
+      "source": "TRT Haber Ekonomi",
+      "date": "31.12.2026 10:59",
+      "url": "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html"
+    },
+    {
+      "id": "rss-76069333",
+      "category": "Resmî Gazete",
+      "title": "Hukuk Muhakemeleri Kanunu Hakem Ücretleri Resmi Gazete'de yayımlandı",
+      "summary": "Adalet Bakanlığınca hazırlanan Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
+      "source": "TRT Haber Gündem",
+      "date": "31.12.2026 10:59",
+      "url": "https://www.trthaber.com/haber/gundem/hukuk-muhakemeleri-kanunu-hakem-ucretleri-resmi-gazetede-yayimlandi-968566.html"
+    },
     {
       "id": "rss-372173883",
       "category": "Resmî Gazete",
