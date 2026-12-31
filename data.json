@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:28:43+03:00",
+  "updatedAt": "2027-01-01T00:28:21+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -297,104 +297,6 @@
       "summary": "İktisat, maliye, kamu yönetimi, mühendislik ve ilgili bölümlerden mezun adaylar için 38 uzman yardımcısı kadrosu açılmıştır."
     },
     {
-      "id": "saglik-mufettis-35",
-      "institution": "T.C. Sağlık Bakanlığı",
-      "title": "35 Müfettiş Yardımcısı Alımı",
-      "category": "Müfettiş Yardımcısı",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS A Grubu",
-      "quota": 35,
-      "nationwide": false,
-      "provinces": [
-        "Ankara"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Merkez (Bilkent)",
-          "count": 35
-        }
-      ],
-      "startDate": "2026-12-21",
-      "deadline": "2026-12-31",
-      "education": "Lisans",
-      "eduLevels": [
-        "lisans"
-      ],
-      "channel": "SBB Kamu İlan",
-      "applyUrl": "https://kamuilan.sbb.gov.tr/",
-      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
-      "summary": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığında istihdam edilmek üzere 35 müfettiş yardımcısı alınacaktır."
-    },
-    {
-      "id": "cevre-30",
-      "institution": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-      "title": "30 Çevre ve Şehircilik Uzman Yardımcısı",
-      "category": "Uzman Yardımcısı",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS A Grubu",
-      "quota": 30,
-      "nationwide": false,
-      "provinces": [
-        "Ankara"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Çankaya (Merkez)",
-          "count": 30
-        }
-      ],
-      "startDate": "2026-12-24",
-      "deadline": "2026-12-31",
-      "education": "Lisans",
-      "eduLevels": [
-        "lisans"
-      ],
-      "channel": "Kariyer Kapısı",
-      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "summary": "Bakanlık merkez teşkilatı için 30 uzman yardımcısı yarışma sınavı ile alınacaktır."
-    },
-    {
-      "id": "devlet-arsivleri-30",
-      "institution": "Devlet Arşivleri Başkanlığı",
-      "title": "30 Sözleşmeli Personel Alımı",
-      "category": "Sözleşmeli Personel",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS B Grubu",
-      "quota": 30,
-      "nationwide": false,
-      "provinces": [
-        "Ankara",
-        "İstanbul"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Yenimahalle (Merkez)",
-          "count": 15
-        },
-        {
-          "province": "İstanbul",
-          "district": "Kağıthane (Osmanlı Arşivi)",
-          "count": 15
-        }
-      ],
-      "startDate": "2026-12-21",
-      "deadline": "2026-12-31",
-      "education": "Lise / Ön Lisans / Lisans",
-      "eduLevels": [
-        "lise",
-        "onlisans",
-        "lisans"
-      ],
-      "channel": "SBB Kamu İlan",
-      "applyUrl": "https://kamuilan.sbb.gov.tr/",
-      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
-      "summary": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığına 30 sözleşmeli personel istihdam edilecektir."
-    },
-    {
       "id": "dhmi-htk-30",
       "institution": "Devlet Hava Meydanları İşletmesi (DHMİ)",
       "title": "30 Stajyer ve Asistan Hava Trafik Kontrolörü",
@@ -424,36 +326,6 @@
       "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
       "sourceUrl": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html",
       "summary": "Hava trafik hizmetlerinde görevlendirilmek üzere stajyer ve asistan hava trafik kontrolörü alımı yapılacaktır."
-    },
-    {
-      "id": "tarim-24",
-      "institution": "T.C. Tarım ve Orman Bakanlığı",
-      "title": "24 Tarım ve Orman Uzman Yardımcısı",
-      "category": "Uzman Yardımcısı",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS A Grubu yarışma sınavı",
-      "quota": 24,
-      "nationwide": false,
-      "provinces": [
-        "Ankara"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Çankaya / Lodumlu",
-          "count": 24
-        }
-      ],
-      "startDate": "2026-12-14",
-      "deadline": "2026-12-31",
-      "education": "Lisans",
-      "eduLevels": [
-        "lisans"
-      ],
-      "channel": "Kariyer Kapısı",
-      "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "sourceUrl": "https://kariyerkapisi.gov.tr/isealim",
-      "summary": "Bakanlık merkez teşkilatında görevlendirilmek üzere 24 Tarım ve Orman Uzman Yardımcısı alınacaktır."
     },
     {
       "id": "adalet-bilisim-22",
@@ -762,37 +634,6 @@
       "applyUrl": "https://kamuilan.sbb.gov.tr/",
       "sourceUrl": "https://kamuilan.sbb.gov.tr/",
       "summary": "Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığında görevlendirilmek üzere 8 müfettiş yardımcısı alınacaktır."
-    },
-    {
-      "id": "ndk-7",
-      "institution": "Nükleer Düzenleme Kurumu",
-      "title": "7 Veri Hazırlama ve Kontrol İşletmeni (VHKİ)",
-      "category": "Memur / Özel Kadro",
-      "kpssStatus": "KPSS'li",
-      "kpssDetail": "KPSS B Grubu",
-      "quota": 7,
-      "nationwide": false,
-      "provinces": [
-        "Ankara"
-      ],
-      "districts": [
-        {
-          "province": "Ankara",
-          "district": "Çankaya (Merkez)",
-          "count": 7
-        }
-      ],
-      "startDate": "2026-12-21",
-      "deadline": "2026-12-31",
-      "education": "Ön Lisans / Lisans",
-      "eduLevels": [
-        "onlisans",
-        "lisans"
-      ],
-      "channel": "SBB Kamu İlan",
-      "applyUrl": "https://kamuilan.sbb.gov.tr/",
-      "sourceUrl": "https://kamuilan.sbb.gov.tr/",
-      "summary": "Nükleer Düzenleme Kurumu merkez teşkilatında görev yapacak 7 VHKİ alımı yapılacaktır."
     },
     {
       "id": "kultur-7",
