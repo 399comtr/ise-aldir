@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:39:03+03:00",
+  "updatedAt": "2026-12-31T19:38:49+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1225,6 +1225,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-55473550",
+      "category": "Kamu Haberleri",
+      "title": "Yurt dışına çıkış harcı ve IMEI kayıt ücretinde yeni tutarlar belirlendi",
+      "summary": "Resmi Gazete'nin mükerrer sayısında yayımlanan tebliğe göre, yurt dışına çıkış harcı bin 250 liradan bin 590 liraya, imei kayıt ücreti 54 bin 258 liradan 69 bin 358 liraya, Özel İletişim Vergisi 700 liradan 890 liraya çıkarıldı.",
+      "source": "TRT Haber Ekonomi",
+      "date": "31.12.2026 19:38",
+      "url": "https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html"
+    },
     {
       "id": "rss-480297152",
       "category": "Resmî Gazete",
