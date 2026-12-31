@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:43:37+03:00",
+  "updatedAt": "2026-12-31T09:49:49+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1225,6 +1225,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-372173883",
+      "category": "Resmî Gazete",
+      "title": "Milletlerarası anlaşmalar Resmi Gazete'de",
+      "summary": "Türkiye'nin imzaladığı iki milletlerarası anlaşma, Cumhurbaşkanı Recep Tayyip Erdoğan tarafından onaylanmasının ardından Resmi Gazete'de yayımlandı.",
+      "source": "TRT Haber Gündem",
+      "date": "31.12.2026 09:49",
+      "url": "https://www.trthaber.com/haber/gundem/milletlerarasi-anlasmalar-resmi-gazetede-968556.html"
+    },
     {
       "id": "rss-609751091",
       "category": "Kamu Haberleri",
