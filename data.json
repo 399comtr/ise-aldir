@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:29:33+03:00",
+  "updatedAt": "2027-01-01T21:30:01+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1066,6 +1066,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-60465159",
+      "category": "Güncel",
+      "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+      "summary": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesinin memur alımına ilişkin iddiaların incelenmesi için talimat verdiğini açıkladı. Bakan Çiftçi, \"Yüksek puanlı adayların başvurularının hangi gerekçeyle reddedildiği tek tek mercek…",
+      "source": "TRT Haber Gündem",
+      "date": "01.01.2027 21:30",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html"
+    },
     {
       "id": "rss-55473550",
       "category": "Kamu Haberleri",
