@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:31:02+03:00",
+  "updatedAt": "2027-01-02T09:33:14+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1066,6 +1066,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-177012367",
+      "category": "Kamu Haberleri",
+      "title": "Memur ve emekli zammında gözler 4 Ocak'ta",
+      "summary": "Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler, maaş artışına odaklandı.",
+      "source": "TRT Haber Ekonomi",
+      "date": "02.01.2027 09:33",
+      "url": "https://www.trthaber.com/haber/ekonomi/memur-ve-emekli-zamminda-gozler-4-ocakta-968870.html"
+    },
     {
       "id": "rss-60465159",
       "category": "Güncel",
