@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:42:38+03:00",
+  "updatedAt": "2027-01-02T11:33:10+03:00",
   "jobs": [
     {
       "id": "saglik-29061",
@@ -1066,6 +1066,15 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-454804651",
+      "category": "Kamu Haberleri",
+      "title": "İthalatta 2027 yılı denetim kapsamı genişletildi",
+      "summary": "Ticaret Bakanlığınca hazırlanan ve oyuncaktan tıbbi cihaza, kimyasallardan anne-bebek ürünlerine kadar birçok ürün grubunun ithalat aşamasındaki denetimlerini düzenleyen 2027 yılı Ürün Güvenliği ve Denetimi Tebliğleri, Resmi Gazete'nin 4. m…",
+      "source": "TRT Haber Ekonomi",
+      "date": "02.01.2027 11:33",
+      "url": "https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html"
+    },
     {
       "id": "rss-177012367",
       "category": "Kamu Haberleri",
